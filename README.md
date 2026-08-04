@@ -73,6 +73,49 @@ git clone https://github.com/your-username/Railway-Seat-Availability-System.git
 
 ---
 
+## 📷 Sample Output
+
+```text
+===== Real-Time Railway Menu =====
+
+1. Check Seat Availability
+2. Book Seats
+3. Display Seat Status
+4. Display Train Info
+5. Exit
+
+Enter your choice: 1
+Enter number of seats to check: 5
+Seats are available.
+
+===== Real-Time Railway Menu =====
+
+1. Check Seat Availability
+2. Book Seats
+3. Display Seat Status
+4. Display Train Info
+5. Exit
+
+Enter your choice: 2
+Enter number of seats to book: 5
+5 seats booked successfully on Express 101.
+
+===== Real-Time Railway Menu =====
+
+1. Check Seat Availability
+2. Book Seats
+3. Display Seat Status
+4. Display Train Info
+5. Exit
+
+Enter your choice: 3
+
+Train: Express 101
+Total Seats: 100
+Booked Seats: 5
+Available Seats: 95
+```
+
 ## 👨‍💻 Author
 
 Developed as a Java Object-Oriented Programming (OOP) project to demonstrate abstraction, inheritance, interfaces, encapsulation, and polymorphism through a simple railway seat reservation system.
